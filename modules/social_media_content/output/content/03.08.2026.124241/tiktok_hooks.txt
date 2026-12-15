@@ -1,0 +1,60 @@
+```json
+
+[
+
+{
+
+"day": 1,
+
+"category": "Promotion",
+
+"topic": "Spring Landscaping Package: Get 10% off your first service!"
+
+},
+
+{
+
+"day": 2,
+
+"category": "Educational",
+
+"topic": "Understanding the Benefits of Mulching in Spring."
+
+},
+
+{
+
+"day": 3,
+
+"category": "Tip",
+
+"topic": "Top 5 Plants to Add to Your Garden This Spring."
+
+},
+
+{
+
+"day": 4,
+
+"category": "Engagement",
+
+"topic": "What's your favorite flower to plant in the spring? Share in the comments!"
+
+},
+
+{
+
+"day": 5,
+
+"category": "Behind the Scenes",
+
+"topic": "A Day in the Life of Our Landscaping Team: Meet Our Crew!"
+
+},
+
+{
+
+"day": 6,
+
+"category": "Testimonial",
+

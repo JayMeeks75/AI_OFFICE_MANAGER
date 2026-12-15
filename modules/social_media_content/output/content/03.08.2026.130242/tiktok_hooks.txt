@@ -1,0 +1,60 @@
+```json
+
+[
+
+{
+
+"day": 1,
+
+"category": "Promotion",
+
+"topic": "Announcing our Spring Plumbing Plumbs Nuts promotion - limited time only!"
+
+},
+
+{
+
+"day": 2,
+
+"category": "Educational",
+
+"topic": "What are the common signs that your plumbing needs attention?"
+
+},
+
+{
+
+"day": 3,
+
+"category": "Tip",
+
+"topic": "3 easy ways to prevent clogs in your kitchen sink."
+
+},
+
+{
+
+"day": 4,
+
+"category": "Engagement",
+
+"topic": "What was your worst plumbing disaster? Share your story!"
+
+},
+
+{
+
+"day": 5,
+
+"category": "Behind the scenes",
+
+"topic": "A day in the life of our plumbing team - meet Joe, our master plumber."
+
+},
+
+{
+
+"day": 6,
+
+"category": "Testimonial",
+

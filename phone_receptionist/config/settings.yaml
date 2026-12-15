@@ -1,0 +1,22 @@
+app:
+  name: "AI Receptionist"
+  environment: "dev"
+  host: "127.0.0.1"
+  port: 8000
+
+platform:
+  default_tier: "bronze"
+  timezone: "America/New_York"
+  max_concurrent_calls: 10
+
+storage:
+  recordings_dir: "storage/recordings"
+  transcripts_dir: "storage/transcripts"
+  logs_dir: "storage/logs"
+  exports_dir: "storage/exports"
+
+billing:
+  currency: "USD"
+  bronze_monthly: 199
+  silver_monthly: 499
+  gold_monthly: 999

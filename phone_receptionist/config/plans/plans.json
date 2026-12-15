@@ -1,0 +1,20 @@
+{
+  "starter": {
+    "name": "Starter",
+    "monthly_price": 49,
+    "calls_per_month": 100,
+    "ai_minutes": 500
+  },
+  "growth": {
+    "name": "Growth",
+    "monthly_price": 199,
+    "calls_per_month": 1000,
+    "ai_minutes": 5000
+  },
+  "enterprise": {
+    "name": "Enterprise",
+    "monthly_price": 999,
+    "calls_per_month": "unlimited",
+    "ai_minutes": "unlimited"
+  }
+}

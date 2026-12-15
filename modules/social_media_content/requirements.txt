@@ -1,0 +1,11 @@
+ruff 
+mypy 
+tqdm
+openai
+pandas
+requests
+beautifulsoup4
+selenium
+webdriver-manager
+watchdog
+tqdm

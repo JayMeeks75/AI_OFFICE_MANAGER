@@ -1,0 +1,23 @@
+[project]
+name = "ai-receptionist"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "elevenlabs>=2.38.1",
+    "fastapi>=0.116.0",
+    "httpx>=0.28.1",
+    "pydantic>=2.11.0",
+    "pydantic-settings>=2.8.0",
+    "pytest>=8.3.5",
+    "python-dotenv>=1.0.1",
+    "python-multipart>=0.0.20",
+    "pyyaml>=6.0.2",
+    "requests>=2.32.3",
+    "rich>=14.0.0",
+    "sqlalchemy>=2.0.38",
+    "tenacity>=9.0.0",
+    "twilio>=9.4.5",
+    "uvicorn[standard]>=0.35.0",
+]

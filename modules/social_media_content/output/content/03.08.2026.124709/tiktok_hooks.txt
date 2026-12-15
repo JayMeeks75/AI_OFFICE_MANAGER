@@ -1,0 +1,60 @@
+```json
+
+[
+
+{
+
+"day": 1,
+
+"category": "Promotion",
+
+"topic": "Spring Cleaning Special: 20% off all handyman services in Ocean Pines!"
+
+},
+
+{
+
+"day": 2,
+
+"category": "Educational",
+
+"topic": "The importance of seasonal home maintenance: What to check this spring."
+
+},
+
+{
+
+"day": 3,
+
+"category": "Tip",
+
+"topic": "5 quick tips for spring home repairs to tackle now."
+
+},
+
+{
+
+"day": 4,
+
+"category": "Engagement",
+
+"topic": "What's on your spring home improvement list? Share in the comments!"
+
+},
+
+{
+
+"day": 5,
+
+"category": "Behind the scenes",
+
+"topic": "A day in the life of your local handyman: Follow our team on a job!"
+
+},
+
+{
+
+"day": 6,
+
+"category": "Testimonial",
+

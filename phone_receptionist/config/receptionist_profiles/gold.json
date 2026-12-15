@@ -1,0 +1,22 @@
+{
+  "tier": "gold",
+  "label": "Gold",
+  "price_monthly": 999,
+  "overage_per_minute": 0.08
+  "features": {
+    "after_hours_mode": true,
+    "appointment_capture": true,
+    "crm_push": true,
+    "call_recording": true,
+    "basic_summary": true,
+    "custom_voice": true,
+    "sms_followup": true,
+    "priority_routing": true,
+    "advanced_reporting": true,
+    "multi_location": true
+  },
+  "limits": {
+    "minutes_included": 5000,
+    "concurrent_calls": 10
+  }
+}
